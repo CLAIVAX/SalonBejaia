@@ -344,12 +344,12 @@ const MapSelect = ({ onSelect }) => {
     };
 
     return (
-        <div className="relative w-[90%] mx-auto h-[540px] rounded-xl overflow-hidden border border-gray-200">
+        <div className="relative w-full md:w-[90%] mx-auto h-[450px] md:h-[540px] rounded-xl overflow-hidden border border-gray-200">
             {/* Map Container */}
             <div ref={mapContainer} className="w-full h-full" />
 
             {/* Search Tool */}
-            <div className="absolute top-4 left-4 z-10 w-80">
+            <div className="absolute top-4 left-4 right-4 md:right-auto z-10 w-auto md:w-80">
                 <div className="bg-white/90 backdrop-blur-sm p-3 rounded-xl flex items-center shadow-lg border border-gray-100">
                     <Search size={18} className="text-gray-400 mr-2" />
                     <input
