@@ -1,0 +1,27 @@
+{
+    "header": {
+        "title": "Welcome to the Regional Exhibition of Algerian Production",
+        "date": "Bejaia, January 18, 19 and 20, 2026",
+        "login": "Login",
+        "register": "Register"
+    },
+    "official_header": {
+        "republic": "PEOPLE'S DEMOCRATIC REPUBLIC OF ALGERIA",
+        "ministry": "Ministry of Domestic Trade and National Market Regulation",
+        "caci": "Algerian Chamber of Commerce and Industry",
+        "wilaya": "Chamber of Commerce and Industry Soummam-Bejaia"
+    },
+    "stand_selection": {
+        "title": "Navigate the exhibition easily.",
+        "subtitle": "You can search or click on a stand to get details.",
+        "search_placeholder": "Search by name, stand...",
+        "loading": "Loading plan...",
+        "disponible": "Available",
+        "reserve": "Reserved",
+        "stand_prefix": "Stand"
+    },
+    "buttons": {
+        "back": "Back",
+        "continue": "Continue"
+    }
+}

@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Floor Plan Preview</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <style>
+        body { margin: 0; padding: 0; }
+        #map { position: absolute; top: 0; bottom: 0; width: 100%; }
+        .stand-label {
+            background: rgba(255,255,255,0.7);
+            border: 1px solid #333;
+            padding: 2px 5px;
+            font-size: 10px;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+    <div id="map"></div>
+    <script>
+        // Init Map
+        // Centered roughly on the stands
+        var map = L.map('map').setView([36.7438, 5.0596], 19);
+
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            maxZoom: 22,
+            attribution: '© OpenStreetMap contributors'
+        }).addTo(map);
+
+        // Fetch the GeoJSON file relative to this HTML
+        // Note: Chrome blocks local file access, so we will try to fetch, 
+        // but if it fails (likely locally), you might need a local server.
+        // HOWEVER, for this 'Live Test' artifact, I will try to inject the data 
+        // if I can. But the file is large.
+        
+        // Let's try to fetch it. If opening directly in a relaxed browser it might work.
+        // OR better: Drag and Drop the HTML or use a local server.
+        
+        fetch('floorplan.geojson')
+            .then(response => response.json())
+            .then(data => {
+                var layer = L.geoJSON(data, {
+                    style: function(feature) {
+                        return {
+                            color: "#ff7800",
+                            weight: 2,
+                            opacity: 0.65,
+                            fillOpacity: 0.2
+                        };
+                    },
+                    onEachFeature: function(feature, layer) {
+                        if (feature.properties) {
+                            var p = feature.properties;
+                            var popupContent = 
+                                '<h3>' + (p.title || p.name) + '</h3>' +
+                                '<b>ID:</b> ' + p.id + '<br>' +
+                                '<b>Exhibitor:</b> ' + p.name + '<br>' +
+                                '<b>Surface:</b> ' + p.surface + ' m²<br>' +
+                                '<b>Dimensions:</b> ' + (p.width||'?') + 'm x ' + (p.height||'?') + 'm<br>' +
+                                '<b>Status:</b> ' + p.status;
+                            
+                            layer.bindPopup(popupContent);
+                            
+                            // Add tooltip for ID
+                            layer.bindTooltip("Stand " + p.id, {
+                                permanent: true, 
+                                direction: "center",
+                                className: "stand-label"
+                            });
+                        }
+                    }
+                }).addTo(map);
+                
+                map.fitBounds(layer.getBounds());
+            })
+            .catch(err => {
+                console.error("Error loading GeoJSON:", err);
+                alert("Could not load floorplan.geojson. If you are opening this file locally (file://), your browser might block it due to CORS security. \n\nSolution: Use a local server (npx http-server) or look at the instructions I provided.");
+            });
+            
+    </script>
+</body>
+</html>

@@ -1,0 +1,2039 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 23,
+      "properties": {
+        "id": "23",
+        "Exposant": "VALPAINT",
+        "Status": "Réservé",
+        "surface": 9,
+        "width": 3,
+        "height": 3,
+        "description": "<strong>Stand 23</strong><br>Exposant: VALPAINT<br>Status: Réservé<br>Surface: 9 m²<br>Dimensions : 3 m x 3 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059718161540444,
+              36.743968772816345
+            ],
+            [
+              5.0597473216161895,
+              36.743955311145946
+            ],
+            [
+              5.05973038855866,
+              36.74393263595429
+            ],
+            [
+              5.059701228482915,
+              36.743946097624686
+            ],
+            [
+              5.059718161540444,
+              36.743968772816345
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 22,
+      "properties": {
+        "id": "22",
+        "Exposant": "RAGNAR",
+        "Status": "Réservé",
+        "surface": 9,
+        "width": 3,
+        "height": 3,
+        "description": "<strong>Stand 22</strong><br>Exposant: RAGNAR<br>Status: Réservé<br>Surface: 9 m²<br>Dimensions : 3 m x 3 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059748327136043,
+              36.743954846950416
+            ],
+            [
+              5.059777487211788,
+              36.74394138528001
+            ],
+            [
+              5.059760554154259,
+              36.74391871008835
+            ],
+            [
+              5.059731394078513,
+              36.74393217175875
+            ],
+            [
+              5.059748327136043,
+              36.743954846950416
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 21,
+      "properties": {
+        "id": "21",
+        "Exposant": "SNC LUXABROSSE",
+        "Status": "Réservé",
+        "surface": 9,
+        "width": 3,
+        "height": 3,
+        "description": "<strong>Stand 21</strong><br>Exposant: SNC LUXABROSSE<br>Status: Réservé<br>Surface: 9 m²<br>Dimensions : 3 m x 3 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059778492731642,
+              36.74394092108448
+            ],
+            [
+              5.059807652807387,
+              36.74392745941408
+            ],
+            [
+              5.0597907197498575,
+              36.74390478422242
+            ],
+            [
+              5.059761559674112,
+              36.74391824589282
+            ],
+            [
+              5.059778492731642,
+              36.74394092108448
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 20,
+      "properties": {
+        "id": "20",
+        "Exposant": "ABIA FOOD",
+        "Status": "Réservé",
+        "surface": 9,
+        "width": 3,
+        "height": 3,
+        "description": "<strong>Stand 20</strong><br>Exposant: ABIA FOOD<br>Status: Réservé<br>Surface: 9 m²<br>Dimensions : 3 m x 3 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.05980865832724,
+              36.74392699521855
+            ],
+            [
+              5.059837818402985,
+              36.743913533548145
+            ],
+            [
+              5.059820885345456,
+              36.74389085835649
+            ],
+            [
+              5.059791725269711,
+              36.743904320026886
+            ],
+            [
+              5.05980865832724,
+              36.74392699521855
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 19,
+      "properties": {
+        "id": "19",
+        "Exposant": "",
+        "Status": "Disponible",
+        "surface": 15,
+        "width": 5,
+        "height": 3,
+        "description": "<strong>Stand 19</strong><br>Exposant: <br>Status: Disponible<br>Surface: 15 m²<br>Dimensions : 5 m x 3 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.0598388239228385,
+              36.743913069352615
+            ],
+            [
+              5.05988809439565,
+              36.743890323771595
+            ],
+            [
+              5.059871161338121,
+              36.74386764857993
+            ],
+            [
+              5.05982189086531,
+              36.74389039416096
+            ],
+            [
+              5.0598388239228385,
+              36.743913069352615
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 18,
+      "properties": {
+        "id": "18",
+        "Exposant": "",
+        "Status": "Disponible",
+        "surface": 12,
+        "width": 3,
+        "height": 4,
+        "description": "<strong>Stand 18</strong><br>Exposant: <br>Status: Disponible<br>Surface: 12 m²<br>Dimensions : 3 m x 4 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059919265511102,
+              36.74387593371013
+            ],
+            [
+              5.059948425586848,
+              36.74386247203973
+            ],
+            [
+              5.059925653543964,
+              36.74383197781646
+            ],
+            [
+              5.059896493468218,
+              36.74384543948686
+            ],
+            [
+              5.059919265511102,
+              36.74387593371013
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 47,
+      "properties": {
+        "id": "47",
+        "Exposant": "Boisson KOUAS KNIAA",
+        "Status": "Réservé",
+        "surface": 24,
+        "width": 3,
+        "height": 8,
+        "description": "<strong>Stand 47</strong><br>Exposant: Boisson KOUAS KNIAA<br>Status: Réservé<br>Surface: 24 m²<br>Dimensions : 3 m x 8 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.05982973939313,
+              36.74386469028396
+            ],
+            [
+              5.059858899468876,
+              36.74385122861356
+            ],
+            [
+              5.059812771484571,
+              36.74378945826386
+            ],
+            [
+              5.059783611408826,
+              36.74380291993426
+            ],
+            [
+              5.05982973939313,
+              36.74386469028396
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17,
+      "properties": {
+        "id": "17",
+        "Exposant": "",
+        "Status": "Disponible",
+        "surface": 12,
+        "width": 3,
+        "height": 4,
+        "description": "<strong>Stand 17</strong><br>Exposant: <br>Status: Disponible<br>Surface: 12 m²<br>Dimensions : 3 m x 4 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059895909569683,
+              36.7438446575837
+            ],
+            [
+              5.059925069645428,
+              36.7438311959133
+            ],
+            [
+              5.059902297602544,
+              36.74380070169003
+            ],
+            [
+              5.0598731375267985,
+              36.74381416336043
+            ],
+            [
+              5.059895909569683,
+              36.7438446575837
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 24,
+      "properties": {
+        "id": "24",
+        "Exposant": "Laiterie Soummam",
+        "Status": "Réservé",
+        "surface": 40,
+        "width": 4,
+        "height": 10,
+        "description": "<strong>Stand 24</strong><br>Exposant: Laiterie Soummam<br>Status: Réservé<br>Surface: 40 m²<br>Dimensions : 4 m x 10 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059653614136068,
+              36.74400908553513
+            ],
+            [
+              5.059692829410347,
+              36.74399098190942
+            ],
+            [
+              5.059635023455333,
+              36.743913573496506
+            ],
+            [
+              5.059595808181054,
+              36.74393167712222
+            ],
+            [
+              5.059653614136068,
+              36.74400908553513
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 34,
+      "properties": {
+        "id": "34",
+        "Exposant": "EURL PHENIX CONFECTION SPA",
+        "Status": "Réservé",
+        "surface": 16,
+        "width": 4,
+        "height": 4,
+        "description": "<strong>Stand 34</strong><br>Exposant: EURL PHENIX CONFECTION SPA<br>Status: Réservé<br>Surface: 16 m²<br>Dimensions : 4 m x 4 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059729187407801,
+              36.743911109837065
+            ],
+            [
+              5.059768402682079,
+              36.74389300621135
+            ],
+            [
+              5.059745630639195,
+              36.743862511988084
+            ],
+            [
+              5.059706415364917,
+              36.7438806156138
+            ],
+            [
+              5.059729187407801,
+              36.743911109837065
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 16,
+      "properties": {
+        "id": "16",
+        "Exposant": "",
+        "Status": "Disponible",
+        "surface": 12,
+        "width": 3,
+        "height": 4,
+        "description": "<strong>Stand 16</strong><br>Exposant: <br>Status: Disponible<br>Surface: 12 m²<br>Dimensions : 3 m x 4 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059872553628263,
+              36.74381338145727
+            ],
+            [
+              5.059901713704008,
+              36.743799919786866
+            ],
+            [
+              5.059878941661124,
+              36.7437694255636
+            ],
+            [
+              5.0598497815853785,
+              36.743782887234005
+            ],
+            [
+              5.059872553628263,
+              36.74381338145727
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 33,
+      "properties": {
+        "id": "33",
+        "Exposant": "SARL BRILEX",
+        "Status": "Réservé",
+        "surface": 32,
+        "width": 4,
+        "height": 8,
+        "description": "<strong>Stand 33</strong><br>Exposant: SARL BRILEX<br>Status: Réservé<br>Surface: 32 m²<br>Dimensions : 4 m x 8 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.0596889666136695,
+              36.74392967765831
+            ],
+            [
+              5.059728181887947,
+              36.7439115740326
+            ],
+            [
+              5.059682053903644,
+              36.7438498036829
+            ],
+            [
+              5.059642838629365,
+              36.74386790730861
+            ],
+            [
+              5.0596889666136695,
+              36.74392967765831
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 35,
+      "properties": {
+        "id": "35",
+        "Exposant": "SPA AGRODIVE",
+        "Status": "Réservé",
+        "surface": 16,
+        "width": 4,
+        "height": 4,
+        "description": "<strong>Stand 35</strong><br>Exposant: SPA AGRODIVE<br>Status: Réservé<br>Surface: 16 m²<br>Dimensions : 4 m x 4 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059705831466381,
+              36.743879833710636
+            ],
+            [
+              5.05974504674066,
+              36.74386173008492
+            ],
+            [
+              5.0597222746977755,
+              36.743831235861656
+            ],
+            [
+              5.059683059423497,
+              36.74384933948737
+            ],
+            [
+              5.059705831466381,
+              36.743879833710636
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 46,
+      "properties": {
+        "id": "46",
+        "Exposant": "SARL Mixoil Lubrifiant",
+        "Status": "Réservé",
+        "surface": 32,
+        "width": 4,
+        "height": 8,
+        "description": "<strong>Stand 46</strong><br>Exposant: SARL Mixoil Lubrifiant<br>Status: Réservé<br>Surface: 32 m²<br>Dimensions : 4 m x 8 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059789518598999,
+              36.7438832581052
+            ],
+            [
+              5.059828733873276,
+              36.74386515447949
+            ],
+            [
+              5.059782605888973,
+              36.74380338412979
+            ],
+            [
+              5.0597433906146945,
+              36.743821487755504
+            ],
+            [
+              5.059789518598999,
+              36.7438832581052
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 15,
+      "properties": {
+        "id": "15",
+        "Exposant": "",
+        "Status": "Disponible",
+        "surface": 12,
+        "width": 3,
+        "height": 4,
+        "description": "<strong>Stand 15</strong><br>Exposant: <br>Status: Disponible<br>Surface: 12 m²<br>Dimensions : 3 m x 4 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059849197686843,
+              36.743782105330844
+            ],
+            [
+              5.059878357762588,
+              36.74376864366044
+            ],
+            [
+              5.059855585719704,
+              36.74373814943717
+            ],
+            [
+              5.0598264256439585,
+              36.74375161110758
+            ],
+            [
+              5.059849197686843,
+              36.743782105330844
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 25,
+      "properties": {
+        "id": "25",
+        "Exposant": "SARL MAXIPOWER",
+        "Status": "Réservé",
+        "surface": 20,
+        "width": 4,
+        "height": 5,
+        "description": "<strong>Stand 25</strong><br>Exposant: SARL MAXIPOWER<br>Status: Réservé<br>Surface: 20 m²<br>Dimensions : 4 m x 5 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059566029355745,
+              36.74389180006102
+            ],
+            [
+              5.059605244630022,
+              36.74387369643531
+            ],
+            [
+              5.059576633601783,
+              36.74383538318043
+            ],
+            [
+              5.059537418327505,
+              36.743853486806145
+            ],
+            [
+              5.059566029355745,
+              36.74389180006102
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 36,
+      "properties": {
+        "id": "36",
+        "Exposant": "FROMAGE WALID",
+        "Status": "Réservé",
+        "surface": 16,
+        "width": 4,
+        "height": 4,
+        "description": "<strong>Stand 36</strong><br>Exposant: FROMAGE WALID<br>Status: Réservé<br>Surface: 16 m²<br>Dimensions : 4 m x 4 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059670797554252,
+              36.743832919521
+            ],
+            [
+              5.05971001282853,
+              36.743814815895284
+            ],
+            [
+              5.059687240785646,
+              36.74378432167202
+            ],
+            [
+              5.059648025511367,
+              36.74380242529773
+            ],
+            [
+              5.059670797554252,
+              36.743832919521
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 48,
+      "properties": {
+        "id": "48",
+        "Exposant": "",
+        "Status": "Disponible",
+        "surface": 15,
+        "width": 3,
+        "height": 5,
+        "description": "<strong>Stand 48</strong><br>Exposant: <br>Status: Disponible<br>Surface: 15 m²<br>Dimensions : 3 m x 5 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059771349539581,
+              36.74378649996788
+            ],
+            [
+              5.059800509615326,
+              36.74377303829748
+            ],
+            [
+              5.059771898587087,
+              36.74373472504261
+            ],
+            [
+              5.059742738511341,
+              36.74374818671301
+            ],
+            [
+              5.059771349539581,
+              36.74378649996788
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14,
+      "properties": {
+        "id": "14",
+        "Exposant": "",
+        "Status": "Disponible",
+        "surface": 12,
+        "width": 3,
+        "height": 4,
+        "description": "<strong>Stand 14</strong><br>Exposant: <br>Status: Disponible<br>Surface: 12 m²<br>Dimensions : 3 m x 4 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059825841745423,
+              36.743750829204416
+            ],
+            [
+              5.059855001821169,
+              36.74373736753401
+            ],
+            [
+              5.0598322297782845,
+              36.74370687331074
+            ],
+            [
+              5.0598030697025385,
+              36.74372033498114
+            ],
+            [
+              5.059825841745423,
+              36.743750829204416
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 45,
+      "properties": {
+        "id": "45",
+        "Exposant": "",
+        "Status": "Disponible",
+        "surface": 20,
+        "width": 4,
+        "height": 5,
+        "description": "<strong>Stand 45</strong><br>Exposant: <br>Status: Disponible<br>Surface: 20 m²<br>Dimensions : 4 m x 5 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059731128745449,
+              36.74380506778913
+            ],
+            [
+              5.059770344019728,
+              36.74378696416342
+            ],
+            [
+              5.059741732991488,
+              36.74374865090854
+            ],
+            [
+              5.05970251771721,
+              36.743766754534256
+            ],
+            [
+              5.059731128745449,
+              36.74380506778913
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 32,
+      "properties": {
+        "id": "32",
+        "Exposant": "EURL STAR Ait Braham",
+        "Status": "Réservé",
+        "surface": 24,
+        "width": 4,
+        "height": 6,
+        "description": "<strong>Stand 32</strong><br>Exposant: EURL STAR Ait Braham<br>Status: Réservé<br>Surface: 24 m²<br>Dimensions : 4 m x 6 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.05963057676012,
+              36.74385148734224
+            ],
+            [
+              5.0596697920343985,
+              36.74383338371653
+            ],
+            [
+              5.059635342020804,
+              36.74378725143004
+            ],
+            [
+              5.059596126746525,
+              36.743805355055756
+            ],
+            [
+              5.05963057676012,
+              36.74385148734224
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 37,
+      "properties": {
+        "id": "37",
+        "Exposant": "",
+        "Status": "Disponible",
+        "surface": 16,
+        "width": 4,
+        "height": 4,
+        "description": "<strong>Stand 37</strong><br>Exposant: <br>Status: Disponible<br>Surface: 16 m²<br>Dimensions : 4 m x 4 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059647441612832,
+              36.74380164339457
+            ],
+            [
+              5.05968665688711,
+              36.743783539768856
+            ],
+            [
+              5.059663884844226,
+              36.74375304554558
+            ],
+            [
+              5.059624669569947,
+              36.743771149171295
+            ],
+            [
+              5.059647441612832,
+              36.74380164339457
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 13,
+      "properties": {
+        "id": "13",
+        "Exposant": "SPA ENASEL",
+        "Status": "Réservé",
+        "surface": 12,
+        "width": 3,
+        "height": 4,
+        "description": "<strong>Stand 13</strong><br>Exposant: SPA ENASEL<br>Status: Réservé<br>Surface: 12 m²<br>Dimensions : 3 m x 4 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059802485804004,
+              36.74371955307799
+            ],
+            [
+              5.059831645879749,
+              36.74370609140758
+            ],
+            [
+              5.0598088738368645,
+              36.743675597184314
+            ],
+            [
+              5.059779713761119,
+              36.74368905885471
+            ],
+            [
+              5.059802485804004,
+              36.74371955307799
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 26,
+      "properties": {
+        "id": "26",
+        "Exposant": "HOMSTYLE",
+        "Status": "Réservé",
+        "surface": 20,
+        "width": 4,
+        "height": 5,
+        "description": "<strong>Stand 26</strong><br>Exposant: HOMSTYLE<br>Status: Réservé<br>Surface: 20 m²<br>Dimensions : 4 m x 5 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.05953683442897,
+              36.743852704902984
+            ],
+            [
+              5.0595760497032485,
+              36.74383460127727
+            ],
+            [
+              5.059547438675009,
+              36.743796288022395
+            ],
+            [
+              5.059508223400731,
+              36.74381439164811
+            ],
+            [
+              5.05953683442897,
+              36.743852704902984
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 49,
+      "properties": {
+        "id": "49",
+        "Exposant": "CEVITAL SPA ROMANA",
+        "Status": "Réservé",
+        "surface": 15,
+        "width": 3,
+        "height": 5,
+        "description": "<strong>Stand 49</strong><br>Exposant: CEVITAL SPA ROMANA<br>Status: Réservé<br>Surface: 15 m²<br>Dimensions : 3 m x 5 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059742154612806,
+              36.74374740480985
+            ],
+            [
+              5.059771314688551,
+              36.743733943139446
+            ],
+            [
+              5.059742703660312,
+              36.74369562988457
+            ],
+            [
+              5.059713543584567,
+              36.743709091554976
+            ],
+            [
+              5.059742154612806,
+              36.74374740480985
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 44,
+      "properties": {
+        "id": "44",
+        "Exposant": "",
+        "Status": "Disponible",
+        "surface": 20,
+        "width": 4,
+        "height": 5,
+        "description": "<strong>Stand 44</strong><br>Exposant: <br>Status: Disponible<br>Surface: 20 m²<br>Dimensions : 4 m x 5 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059701933818674,
+              36.743765972631095
+            ],
+            [
+              5.059741149092953,
+              36.74374786900538
+            ],
+            [
+              5.059712538064713,
+              36.743709555750506
+            ],
+            [
+              5.059673322790435,
+              36.74372765937622
+            ],
+            [
+              5.059701933818674,
+              36.743765972631095
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 31,
+      "properties": {
+        "id": "31",
+        "Exposant": "SARL Maxigou",
+        "Status": "Réservé",
+        "surface": 24,
+        "width": 4,
+        "height": 6,
+        "description": "<strong>Stand 31</strong><br>Exposant: SARL Maxigou<br>Status: Réservé<br>Surface: 24 m²<br>Dimensions : 4 m x 6 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.05959554284799,
+              36.743804573152595
+            ],
+            [
+              5.059634758122269,
+              36.74378646952688
+            ],
+            [
+              5.059600308108674,
+              36.743740337240396
+            ],
+            [
+              5.059561092834396,
+              36.74375844086611
+            ],
+            [
+              5.05959554284799,
+              36.743804573152595
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 38,
+      "properties": {
+        "id": "38",
+        "Exposant": "",
+        "Status": "Disponible",
+        "surface": 16,
+        "width": 4,
+        "height": 4,
+        "description": "<strong>Stand 38</strong><br>Exposant: <br>Status: Disponible<br>Surface: 16 m²<br>Dimensions : 4 m x 4 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059624085671412,
+              36.743770367268134
+            ],
+            [
+              5.05966330094569,
+              36.74375226364243
+            ],
+            [
+              5.059640528902806,
+              36.74372176941915
+            ],
+            [
+              5.059601313628527,
+              36.743739873044866
+            ],
+            [
+              5.059624085671412,
+              36.743770367268134
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 12,
+      "properties": {
+        "id": "12",
+        "Exposant": "-",
+        "Status": "Disponible",
+        "surface": 21,
+        "width": 3,
+        "height": 7,
+        "description": "<strong>Stand 12</strong><br>Exposant: -<br>Status: Disponible<br>Surface: 21 m²<br>Dimensions : 3 m x 7 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059779129862584,
+              36.74368827695155
+            ],
+            [
+              5.059808289938329,
+              36.74367481528115
+            ],
+            [
+              5.05976800093938,
+              36.743620863963066
+            ],
+            [
+              5.059738840863634,
+              36.743634325633465
+            ],
+            [
+              5.059779129862584,
+              36.74368827695155
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 27,
+      "properties": {
+        "id": "27",
+        "Exposant": "SARL MAXIPOWER",
+        "Status": "Réservé",
+        "surface": 20,
+        "width": 4,
+        "height": 5,
+        "description": "<strong>Stand 27</strong><br>Exposant: SARL MAXIPOWER<br>Status: Réservé<br>Surface: 20 m²<br>Dimensions : 4 m x 5 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059507639502195,
+              36.74381360974495
+            ],
+            [
+              5.059546854776474,
+              36.743795506119234
+            ],
+            [
+              5.059518243748234,
+              36.743757192864365
+            ],
+            [
+              5.059479028473956,
+              36.74377529649007
+            ],
+            [
+              5.059507639502195,
+              36.74381360974495
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 43,
+      "properties": {
+        "id": "43",
+        "Exposant": "SARL SCIS",
+        "Status": "Réservé",
+        "surface": 35,
+        "width": 7,
+        "height": 5,
+        "description": "<strong>Stand 43</strong><br>Exposant: SARL SCIS<br>Status: Réservé<br>Surface: 35 m²<br>Dimensions : 7 m x 5 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.0596727388919,
+              36.74372687747306
+            ],
+            [
+              5.0597421197617765,
+              36.74369484798141
+            ],
+            [
+              5.059713508733537,
+              36.74365653472653
+            ],
+            [
+              5.059644127863661,
+              36.74368856421818
+            ],
+            [
+              5.0596727388919,
+              36.74372687747306
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 30,
+      "properties": {
+        "id": "30",
+        "Exposant": "ADMINISTRATION",
+        "Status": "Réservé",
+        "surface": 24,
+        "width": 8,
+        "height": 3,
+        "description": "<strong>Stand 30</strong><br>Exposant: ADMINISTRATION<br>Status: Réservé<br>Surface: 24 m²<br>Dimensions : 8 m x 3 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059560508935861,
+              36.74375765896295
+            ],
+            [
+              5.05963994500427,
+              36.74372098751599
+            ],
+            [
+              5.059623011946742,
+              36.743698312324334
+            ],
+            [
+              5.059543575878331,
+              36.74373498377129
+            ],
+            [
+              5.059560508935861,
+              36.74375765896295
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 11,
+      "properties": {
+        "id": "11",
+        "Exposant": "Biscuiterie tidja sarl",
+        "Status": "Réservé",
+        "surface": 9,
+        "width": 3,
+        "height": 3,
+        "description": "<strong>Stand 11</strong><br>Exposant: Biscuiterie tidja sarl<br>Status: Réservé<br>Surface: 9 m²<br>Dimensions : 3 m x 3 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059738256965099,
+              36.743633543730304
+            ],
+            [
+              5.059767417040844,
+              36.743620082059905
+            ],
+            [
+              5.059750483983315,
+              36.74359740686824
+            ],
+            [
+              5.05972132390757,
+              36.743610868538646
+            ],
+            [
+              5.059738256965099,
+              36.743633543730304
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 42,
+      "properties": {
+        "id": "42",
+        "Exposant": "DPR AXXAM",
+        "Status": "Réservé",
+        "surface": 21,
+        "width": 7,
+        "height": 3,
+        "description": "<strong>Stand 42</strong><br>Exposant: DPR AXXAM<br>Status: Réservé<br>Surface: 21 m²<br>Dimensions : 7 m x 3 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.05962602700906,
+              36.7436643252202
+            ],
+            [
+              5.059695407878937,
+              36.74363229572855
+            ],
+            [
+              5.059678474821408,
+              36.743609620536894
+            ],
+            [
+              5.059609093951531,
+              36.743641650028536
+            ],
+            [
+              5.05962602700906,
+              36.7436643252202
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 10,
+      "properties": {
+        "id": "10",
+        "Exposant": "PASTA WORLD",
+        "Status": "Réservé",
+        "surface": 9,
+        "width": 3,
+        "height": 3,
+        "description": "<strong>Stand 10</strong><br>Exposant: PASTA WORLD<br>Status: Réservé<br>Surface: 9 m²<br>Dimensions : 3 m x 3 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059720740009034,
+              36.743610086635485
+            ],
+            [
+              5.059749900084779,
+              36.74359662496508
+            ],
+            [
+              5.059732967027251,
+              36.74357394977342
+            ],
+            [
+              5.059703806951505,
+              36.74358741144382
+            ],
+            [
+              5.059720740009034,
+              36.743610086635485
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 29,
+      "properties": {
+        "id": "29",
+        "Exposant": "SARL V M S INDUSTRIE",
+        "Status": "Réservé",
+        "surface": 40,
+        "width": 8,
+        "height": 5,
+        "description": "<strong>Stand 29</strong><br>Exposant: SARL V M S INDUSTRIE<br>Status: Réservé<br>Surface: 40 m²<br>Dimensions : 8 m x 5 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059525475023731,
+              36.74371074477331
+            ],
+            [
+              5.059604911092141,
+              36.74367407332635
+            ],
+            [
+              5.059576300063902,
+              36.74363576007148
+            ],
+            [
+              5.059496863995491,
+              36.74367243151843
+            ],
+            [
+              5.059525475023731,
+              36.74371074477331
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1,
+      "properties": {
+        "id": "1",
+        "Exposant": "COGB LA BELLE",
+        "Status": "Réservé",
+        "surface": 20,
+        "width": 4,
+        "height": 5,
+        "description": "<strong>Stand 1</strong><br>Exposant: COGB LA BELLE<br>Status: Réservé<br>Surface: 20 m²<br>Dimensions : 4 m x 5 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059449249648646,
+              36.74373541942888
+            ],
+            [
+              5.059488464922924,
+              36.74371731580317
+            ],
+            [
+              5.059459853894685,
+              36.74367900254829
+            ],
+            [
+              5.059420638620407,
+              36.743697106174004
+            ],
+            [
+              5.059449249648646,
+              36.74373541942888
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 41,
+      "properties": {
+        "id": "41",
+        "Exposant": "SARL SET TOUDJA",
+        "Status": "Réservé",
+        "surface": 16,
+        "width": 4,
+        "height": 4,
+        "description": "<strong>Stand 41</strong><br>Exposant: SARL SET TOUDJA<br>Status: Réservé<br>Surface: 16 m²<br>Dimensions : 4 m x 4 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059608510052995,
+              36.743640868125375
+            ],
+            [
+              5.059647725327274,
+              36.74362276449966
+            ],
+            [
+              5.0596249532843895,
+              36.743592270276395
+            ],
+            [
+              5.059585738010111,
+              36.74361037390211
+            ],
+            [
+              5.059608510052995,
+              36.743640868125375
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 9,
+      "properties": {
+        "id": "9",
+        "Exposant": "GENERAL EMBALLAGE",
+        "Status": "Réservé",
+        "surface": 9,
+        "width": 3,
+        "height": 3,
+        "description": "<strong>Stand 9</strong><br>Exposant: GENERAL EMBALLAGE<br>Status: Réservé<br>Surface: 9 m²<br>Dimensions : 3 m x 3 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.05970322305297,
+              36.74358662954066
+            ],
+            [
+              5.059732383128715,
+              36.74357316787026
+            ],
+            [
+              5.059715450071185,
+              36.7435504926786
+            ],
+            [
+              5.05968628999544,
+              36.743563954349
+            ],
+            [
+              5.05970322305297,
+              36.74358662954066
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 50,
+      "properties": {
+        "id": "50",
+        "Exposant": "",
+        "Status": "Disponible",
+        "surface": 21,
+        "width": 3,
+        "height": 7,
+        "description": "<strong>Stand 50</strong><br>Exposant: <br>Status: Disponible<br>Surface: 21 m²<br>Dimensions : 3 m x 7 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059648730847127,
+              36.74362230030413
+            ],
+            [
+              5.059677890922872,
+              36.74360883863373
+            ],
+            [
+              5.0596376019239235,
+              36.74355488731564
+            ],
+            [
+              5.0596084418481775,
+              36.743568348986045
+            ],
+            [
+              5.059648730847127,
+              36.74362230030413
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 28,
+      "properties": {
+        "id": "28",
+        "Exposant": "EURL GROUZ BENHACINE",
+        "Status": "Réservé",
+        "surface": 20,
+        "width": 4,
+        "height": 5,
+        "description": "<strong>Stand 28</strong><br>Exposant: EURL GROUZ BENHACINE<br>Status: Réservé<br>Surface: 20 m²<br>Dimensions : 4 m x 5 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.0594962800969565,
+              36.74367164961527
+            ],
+            [
+              5.059535495371234,
+              36.74365354598956
+            ],
+            [
+              5.059506884342995,
+              36.74361523273468
+            ],
+            [
+              5.059467669068717,
+              36.743633336360396
+            ],
+            [
+              5.0594962800969565,
+              36.74367164961527
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 39,
+      "properties": {
+        "id": "39",
+        "Exposant": "",
+        "Status": "Disponible",
+        "surface": 20,
+        "width": 4,
+        "height": 5,
+        "description": "<strong>Stand 39</strong><br>Exposant: <br>Status: Disponible<br>Surface: 20 m²<br>Dimensions : 4 m x 5 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059536500891088,
+              36.74365308179403
+            ],
+            [
+              5.059575716165366,
+              36.743634978168316
+            ],
+            [
+              5.059547105137127,
+              36.74359666491344
+            ],
+            [
+              5.059507889862848,
+              36.74361476853915
+            ],
+            [
+              5.059536500891088,
+              36.74365308179403
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 40,
+      "properties": {
+        "id": "40",
+        "Exposant": "SARL MERIPLAST",
+        "Status": "Réservé",
+        "surface": 12,
+        "width": 4,
+        "height": 3,
+        "description": "<strong>Stand 40</strong><br>Exposant: SARL MERIPLAST<br>Status: Réservé<br>Surface: 12 m²<br>Dimensions : 4 m x 3 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059585154111575,
+              36.74360959199895
+            ],
+            [
+              5.059624369385854,
+              36.743591488373234
+            ],
+            [
+              5.059607436328324,
+              36.743568813181575
+            ],
+            [
+              5.059568221054046,
+              36.74358691680729
+            ],
+            [
+              5.059585154111575,
+              36.74360959199895
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "properties": {
+        "id": "2",
+        "Exposant": "",
+        "Status": "Disponible",
+        "surface": 20,
+        "width": 4,
+        "height": 5,
+        "description": "<strong>Stand 2</strong><br>Exposant: <br>Status: Disponible<br>Surface: 20 m²<br>Dimensions : 4 m x 5 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059420054721871,
+              36.74369632427084
+            ],
+            [
+              5.059459269996149,
+              36.74367822064513
+            ],
+            [
+              5.05943065896791,
+              36.74363990739025
+            ],
+            [
+              5.059391443693632,
+              36.74365801101597
+            ],
+            [
+              5.059420054721871,
+              36.74369632427084
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 8,
+      "properties": {
+        "id": "8",
+        "Exposant": "LEATHER INDUSTRIE",
+        "Status": "Réservé",
+        "surface": 12,
+        "width": 3,
+        "height": 4,
+        "description": "<strong>Stand 8</strong><br>Exposant: LEATHER INDUSTRIE<br>Status: Réservé<br>Surface: 12 m²<br>Dimensions : 3 m x 4 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.0596857060969045,
+              36.74356317244584
+            ],
+            [
+              5.05971486617265,
+              36.74354971077544
+            ],
+            [
+              5.059692094129765,
+              36.743519216552166
+            ],
+            [
+              5.05966293405402,
+              36.74353267822257
+            ],
+            [
+              5.0596857060969045,
+              36.74356317244584
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "properties": {
+        "id": "3",
+        "Exposant": "SPA EATIT Ex Icotal",
+        "Status": "Réservé",
+        "surface": 16,
+        "width": 4,
+        "height": 4,
+        "description": "<strong>Stand 3</strong><br>Exposant: SPA EATIT Ex Icotal<br>Status: Réservé<br>Surface: 16 m²<br>Dimensions : 4 m x 4 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059390859795096,
+              36.743657229112806
+            ],
+            [
+              5.059430075069375,
+              36.74363912548709
+            ],
+            [
+              5.05940730302649,
+              36.743608631263825
+            ],
+            [
+              5.059368087752212,
+              36.74362673488954
+            ],
+            [
+              5.059390859795096,
+              36.743657229112806
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "properties": {
+        "id": "4",
+        "Exposant": "SARL NOMADE AYRIS",
+        "Status": "Réservé",
+        "surface": 24,
+        "width": 8,
+        "height": 3,
+        "description": "<strong>Stand 4</strong><br>Exposant: SARL NOMADE AYRIS<br>Status: Réservé<br>Surface: 24 m²<br>Dimensions : 8 m x 3 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059455407199471,
+              36.74361691639402
+            ],
+            [
+              5.0595348432678815,
+              36.74358024494706
+            ],
+            [
+              5.059517910210352,
+              36.7435575697554
+            ],
+            [
+              5.059438474141942,
+              36.74359424120236
+            ],
+            [
+              5.059455407199471,
+              36.74361691639402
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "properties": {
+        "id": "5",
+        "Exposant": "EURL CONTRA 2P RAMINA",
+        "Status": "Réservé",
+        "surface": 12,
+        "width": 4,
+        "height": 3,
+        "description": "<strong>Stand 5</strong><br>Exposant: EURL CONTRA 2P RAMINA<br>Status: Réservé<br>Surface: 12 m²<br>Dimensions : 4 m x 3 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059535848787735,
+              36.74357978075153
+            ],
+            [
+              5.059575064062013,
+              36.74356167712582
+            ],
+            [
+              5.059558131004484,
+              36.74353900193416
+            ],
+            [
+              5.059518915730205,
+              36.74355710555987
+            ],
+            [
+              5.059535848787735,
+              36.74357978075153
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "properties": {
+        "id": "6",
+        "Exposant": "",
+        "Status": "Disponible",
+        "surface": 15,
+        "width": 5,
+        "height": 3,
+        "description": "<strong>Stand 6</strong><br>Exposant: <br>Status: Disponible<br>Surface: 15 m²<br>Dimensions : 5 m x 3 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059576069581866,
+              36.74356121293029
+            ],
+            [
+              5.059625340054677,
+              36.74353846734927
+            ],
+            [
+              5.059608406997149,
+              36.7435157921576
+            ],
+            [
+              5.059559136524337,
+              36.74353853773863
+            ],
+            [
+              5.059576069581866,
+              36.74356121293029
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7,
+      "properties": {
+        "id": "7",
+        "Exposant": "SPA C&H ALCOST",
+        "Status": "Réservé",
+        "surface": 12,
+        "width": 3,
+        "height": 4,
+        "description": "<strong>Stand 7</strong><br>Exposant: SPA C&H ALCOST<br>Status: Réservé<br>Surface: 12 m²<br>Dimensions : 3 m x 4 m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.0596623501554845,
+              36.74353189631941
+            ],
+            [
+              5.0596915102312305,
+              36.743518434649005
+            ],
+            [
+              5.059668738188346,
+              36.74348794042574
+            ],
+            [
+              5.0596395781126,
+              36.74350140209614
+            ],
+            [
+              5.0596623501554845,
+              36.74353189631941
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "entrance-1",
+        "type": "entrance",
+        "Exposant": "Entrée/Sortie",
+        "Status": "Entrance",
+        "description": "<strong>Entrée / Sortie Principal</strong>"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.059485,
+          36.743745
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "entrance-2",
+        "type": "entrance",
+        "Exposant": "Entrée/Sortie",
+        "Status": "Entrance",
+        "description": "<strong>Entrée / Sortie Secondaire</strong>"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.0596005,
+          36.7439026
+        ]
+      }
+    }
+  ]
+}

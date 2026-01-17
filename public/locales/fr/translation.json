@@ -1,0 +1,27 @@
+{
+    "header": {
+        "title": "Bienvenue au Salon Régional de la Production Algérienne",
+        "date": "Bejaia le 18, 19 et 20 Janvier 2026",
+        "login": "Se connecter",
+        "register": "S'inscrire"
+    },
+    "official_header": {
+        "republic": "RÉPUBLIQUE ALGÉRIENNE DÉMOCRATIQUE ET POPULAIRE",
+        "ministry": "Ministère du Commerce Intérieur et de la Régulation du Marché National",
+        "caci": "Chambre Algérienne du Commerce et d'Industrie",
+        "wilaya": "Chambre de Wilaya Soummam-Bejaia"
+    },
+    "stand_selection": {
+        "title": "Naviguez facilement dans le salon.",
+        "subtitle": "Vous pouvez chercher ou cliquer sur un stand pour avoir les détails.",
+        "search_placeholder": "Recherche par nom, stand...",
+        "loading": "Chargement du plan...",
+        "disponible": "Disponible",
+        "reserve": "Réservé",
+        "stand_prefix": "Stand"
+    },
+    "buttons": {
+        "back": "Retour",
+        "continue": "Continuer"
+    }
+}

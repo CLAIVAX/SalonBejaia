@@ -1,0 +1,2249 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 17,
+      "properties": {
+        "id": "17",
+        "title": "Available",
+        "name": "Available",
+        "surface": 9,
+        "width": 3,
+        "height": 3,
+        "description": "<strong>Stand 17</strong><br>Exhibitor: Available<br>Surface: 9 m²<br>Size: 3m x 3m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059808447516581,
+              36.7439276182679
+            ],
+            [
+              5.05983861311218,
+              36.74391369240196
+            ],
+            [
+              5.05983861311218,
+              36.74391369240196
+            ],
+            [
+              5.059821096156115,
+              36.74389023530714
+            ],
+            [
+              5.059790930560516,
+              36.74390416117307
+            ],
+            [
+              5.059808447516581,
+              36.7439276182679
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 23,
+      "properties": {
+        "id": "23",
+        "title": "Available",
+        "name": "Available",
+        "surface": 9,
+        "width": 3,
+        "height": 3,
+        "description": "<strong>Stand 23</strong><br>Exhibitor: Available<br>Surface: 9 m²<br>Size: 3m x 3m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059717950729785,
+              36.74396939586569
+            ],
+            [
+              5.059748116325384,
+              36.74395546999976
+            ],
+            [
+              5.059748116325384,
+              36.74395546999976
+            ],
+            [
+              5.059730599369319,
+              36.74393201290494
+            ],
+            [
+              5.05970043377372,
+              36.74394593877087
+            ],
+            [
+              5.059717950729785,
+              36.74396939586569
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 22,
+      "properties": {
+        "id": "22",
+        "title": "Available",
+        "name": "Available",
+        "surface": 9,
+        "width": 3,
+        "height": 3,
+        "description": "<strong>Stand 22</strong><br>Exhibitor: Available<br>Surface: 9 m²<br>Size: 3m x 3m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059748116325384,
+              36.74395546999976
+            ],
+            [
+              5.059778281920982,
+              36.743941544133826
+            ],
+            [
+              5.059778281920982,
+              36.743941544133826
+            ],
+            [
+              5.059760764964918,
+              36.743918087039006
+            ],
+            [
+              5.059730599369319,
+              36.74393201290494
+            ],
+            [
+              5.059748116325384,
+              36.74395546999976
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 21,
+      "properties": {
+        "id": "21",
+        "title": "Available",
+        "name": "Available",
+        "surface": 9,
+        "width": 3,
+        "height": 3,
+        "description": "<strong>Stand 21</strong><br>Exhibitor: Available<br>Surface: 9 m²<br>Size: 3m x 3m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059778281920982,
+              36.743941544133826
+            ],
+            [
+              5.059808447516581,
+              36.7439276182679
+            ],
+            [
+              5.059808447516581,
+              36.7439276182679
+            ],
+            [
+              5.059790930560516,
+              36.74390416117307
+            ],
+            [
+              5.059760764964918,
+              36.743918087039006
+            ],
+            [
+              5.059778281920982,
+              36.743941544133826
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 20,
+      "properties": {
+        "id": "20",
+        "title": "Available",
+        "name": "Available",
+        "surface": 9,
+        "width": 3,
+        "height": 3,
+        "description": "<strong>Stand 20</strong><br>Exhibitor: Available<br>Surface: 9 m²<br>Size: 3m x 3m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059808447516581,
+              36.7439276182679
+            ],
+            [
+              5.05983861311218,
+              36.74391369240196
+            ],
+            [
+              5.05983861311218,
+              36.74391369240196
+            ],
+            [
+              5.059821096156115,
+              36.74389023530714
+            ],
+            [
+              5.059790930560516,
+              36.74390416117307
+            ],
+            [
+              5.059808447516581,
+              36.7439276182679
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 19,
+      "properties": {
+        "id": "19",
+        "title": "Available",
+        "name": "Available",
+        "surface": 15,
+        "width": 5,
+        "height": 3,
+        "description": "<strong>Stand 19</strong><br>Exhibitor: Available<br>Surface: 15 m²<br>Size: 5m x 3m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.05983861311218,
+              36.74391369240196
+            ],
+            [
+              5.059888889104845,
+              36.74389048262541
+            ],
+            [
+              5.059888889104845,
+              36.74389048262541
+            ],
+            [
+              5.05987137214878,
+              36.743867025530584
+            ],
+            [
+              5.059821096156115,
+              36.74389023530714
+            ],
+            [
+              5.05983861311218,
+              36.74391369240196
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 18,
+      "properties": {
+        "id": "18",
+        "title": "Available",
+        "name": "Available",
+        "surface": 12,
+        "width": 3,
+        "height": 4,
+        "description": "<strong>Stand 18</strong><br>Exhibitor: Available<br>Surface: 12 m²<br>Size: 3m x 4m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059919054700443,
+              36.743876556759474
+            ],
+            [
+              5.059949220296042,
+              36.743862630893545
+            ],
+            [
+              5.059949220296042,
+              36.743862630893545
+            ],
+            [
+              5.059925864354622,
+              36.74383135476711
+            ],
+            [
+              5.059895698759023,
+              36.743845280633046
+            ],
+            [
+              5.059919054700443,
+              36.743876556759474
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 47,
+      "properties": {
+        "id": "47",
+        "title": "Available",
+        "name": "Available",
+        "surface": 24,
+        "width": 3,
+        "height": 8,
+        "description": "<strong>Stand 47</strong><br>Exhibitor: Available<br>Surface: 24 m²<br>Size: 3m x 8m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059829528582471,
+              36.7438653133333
+            ],
+            [
+              5.05985969417807,
+              36.74385138746737
+            ],
+            [
+              5.05985969417807,
+              36.74385138746737
+            ],
+            [
+              5.05981298229523,
+              36.74378883521452
+            ],
+            [
+              5.059782816699632,
+              36.743802761080445
+            ],
+            [
+              5.059829528582471,
+              36.7438653133333
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17,
+      "properties": {
+        "id": "17",
+        "title": "Available",
+        "name": "Available",
+        "surface": 12,
+        "width": 3,
+        "height": 4,
+        "description": "<strong>Stand 17</strong><br>Exhibitor: Available<br>Surface: 12 m²<br>Size: 3m x 4m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059895698759023,
+              36.743845280633046
+            ],
+            [
+              5.059925864354622,
+              36.74383135476711
+            ],
+            [
+              5.059925864354622,
+              36.74383135476711
+            ],
+            [
+              5.059902508413202,
+              36.74380007864068
+            ],
+            [
+              5.059872342817604,
+              36.74381400450662
+            ],
+            [
+              5.059895698759023,
+              36.743845280633046
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 24,
+      "properties": {
+        "id": "24",
+        "title": "Available",
+        "name": "Available",
+        "surface": 40,
+        "width": 4,
+        "height": 10,
+        "description": "<strong>Stand 24</strong><br>Exhibitor: Available<br>Surface: 40 m²<br>Size: 4m x 10m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.0596534033254095,
+              36.74400970858448
+            ],
+            [
+              5.059693624119541,
+              36.743991140763235
+            ],
+            [
+              5.059693624119541,
+              36.743991140763235
+            ],
+            [
+              5.059635234265992,
+              36.74391295044716
+            ],
+            [
+              5.05959501347186,
+              36.743931518268404
+            ],
+            [
+              5.0596534033254095,
+              36.74400970858448
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 34,
+      "properties": {
+        "id": "34",
+        "title": "Available",
+        "name": "Available",
+        "surface": 16,
+        "width": 4,
+        "height": 4,
+        "description": "<strong>Stand 34</strong><br>Exhibitor: Available<br>Surface: 16 m²<br>Size: 4m x 4m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059728976597142,
+              36.74391173288641
+            ],
+            [
+              5.059769197391273,
+              36.74389316506517
+            ],
+            [
+              5.059769197391273,
+              36.74389316506517
+            ],
+            [
+              5.059745841449854,
+              36.74386188893874
+            ],
+            [
+              5.0597056206557225,
+              36.74388045675998
+            ],
+            [
+              5.059728976597142,
+              36.74391173288641
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 16,
+      "properties": {
+        "id": "16",
+        "title": "Available",
+        "name": "Available",
+        "surface": 12,
+        "width": 3,
+        "height": 4,
+        "description": "<strong>Stand 16</strong><br>Exhibitor: Available<br>Surface: 12 m²<br>Size: 3m x 4m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059872342817604,
+              36.74381400450662
+            ],
+            [
+              5.059902508413202,
+              36.74380007864068
+            ],
+            [
+              5.059902508413202,
+              36.74380007864068
+            ],
+            [
+              5.059879152471782,
+              36.74376880251425
+            ],
+            [
+              5.059848986876184,
+              36.74378272838019
+            ],
+            [
+              5.059872342817604,
+              36.74381400450662
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 33,
+      "properties": {
+        "id": "33",
+        "title": "Available",
+        "name": "Available",
+        "surface": 32,
+        "width": 4,
+        "height": 8,
+        "description": "<strong>Stand 33</strong><br>Exhibitor: Available<br>Surface: 32 m²<br>Size: 4m x 8m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.05968875580301,
+              36.74393030070766
+            ],
+            [
+              5.059728976597142,
+              36.74391173288641
+            ],
+            [
+              5.059728976597142,
+              36.74391173288641
+            ],
+            [
+              5.0596822647143025,
+              36.74384918063355
+            ],
+            [
+              5.059642043920171,
+              36.7438677484548
+            ],
+            [
+              5.05968875580301,
+              36.74393030070766
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 35,
+      "properties": {
+        "id": "35",
+        "title": "Available",
+        "name": "Available",
+        "surface": 16,
+        "width": 4,
+        "height": 4,
+        "description": "<strong>Stand 35</strong><br>Exhibitor: Available<br>Surface: 16 m²<br>Size: 4m x 4m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.0597056206557225,
+              36.74388045675998
+            ],
+            [
+              5.059745841449854,
+              36.74386188893874
+            ],
+            [
+              5.059745841449854,
+              36.74386188893874
+            ],
+            [
+              5.059722485508434,
+              36.74383061281231
+            ],
+            [
+              5.0596822647143025,
+              36.74384918063355
+            ],
+            [
+              5.0597056206557225,
+              36.74388045675998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 46,
+      "properties": {
+        "id": "46",
+        "title": "Available",
+        "name": "Available",
+        "surface": 32,
+        "width": 4,
+        "height": 8,
+        "description": "<strong>Stand 46</strong><br>Exhibitor: Available<br>Surface: 32 m²<br>Size: 4m x 8m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059789307788339,
+              36.743883881154545
+            ],
+            [
+              5.059829528582471,
+              36.7438653133333
+            ],
+            [
+              5.059829528582471,
+              36.7438653133333
+            ],
+            [
+              5.059782816699632,
+              36.743802761080445
+            ],
+            [
+              5.0597425959055,
+              36.74382132890169
+            ],
+            [
+              5.059789307788339,
+              36.743883881154545
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 15,
+      "properties": {
+        "id": "15",
+        "title": "Available",
+        "name": "Available",
+        "surface": 12,
+        "width": 3,
+        "height": 4,
+        "description": "<strong>Stand 15</strong><br>Exhibitor: Available<br>Surface: 12 m²<br>Size: 3m x 4m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059848986876184,
+              36.74378272838019
+            ],
+            [
+              5.059879152471782,
+              36.74376880251425
+            ],
+            [
+              5.059879152471782,
+              36.74376880251425
+            ],
+            [
+              5.059855796530363,
+              36.743737526387825
+            ],
+            [
+              5.059825630934764,
+              36.74375145225376
+            ],
+            [
+              5.059848986876184,
+              36.74378272838019
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 25,
+      "properties": {
+        "id": "25",
+        "title": "Available",
+        "name": "Available",
+        "surface": 20,
+        "width": 4,
+        "height": 5,
+        "description": "<strong>Stand 25</strong><br>Exhibitor: Available<br>Surface: 20 m²<br>Size: 4m x 5m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059565818545085,
+              36.74389242311037
+            ],
+            [
+              5.059606039339217,
+              36.743873855289124
+            ],
+            [
+              5.059606039339217,
+              36.743873855289124
+            ],
+            [
+              5.059576844412442,
+              36.74383476013109
+            ],
+            [
+              5.05953662361831,
+              36.74385332795233
+            ],
+            [
+              5.059565818545085,
+              36.74389242311037
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 36,
+      "properties": {
+        "id": "36",
+        "title": "Available",
+        "name": "Available",
+        "surface": 16,
+        "width": 4,
+        "height": 4,
+        "description": "<strong>Stand 36</strong><br>Exhibitor: Available<br>Surface: 16 m²<br>Size: 4m x 4m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059670586743593,
+              36.74383354257034
+            ],
+            [
+              5.059710807537725,
+              36.7438149747491
+            ],
+            [
+              5.059710807537725,
+              36.7438149747491
+            ],
+            [
+              5.059687451596305,
+              36.74378369862267
+            ],
+            [
+              5.059647230802173,
+              36.743802266443915
+            ],
+            [
+              5.059670586743593,
+              36.74383354257034
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 48,
+      "properties": {
+        "id": "48",
+        "title": "Available",
+        "name": "Available",
+        "surface": 15,
+        "width": 3,
+        "height": 5,
+        "description": "<strong>Stand 48</strong><br>Exhibitor: Available<br>Surface: 15 m²<br>Size: 3m x 5m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059771138728921,
+              36.743787123017235
+            ],
+            [
+              5.0598013043245205,
+              36.7437731971513
+            ],
+            [
+              5.0598013043245205,
+              36.7437731971513
+            ],
+            [
+              5.059772109397746,
+              36.74373410199326
+            ],
+            [
+              5.059741943802147,
+              36.7437480278592
+            ],
+            [
+              5.059771138728921,
+              36.743787123017235
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14,
+      "properties": {
+        "id": "14",
+        "title": "Available",
+        "name": "Available",
+        "surface": 12,
+        "width": 3,
+        "height": 4,
+        "description": "<strong>Stand 14</strong><br>Exhibitor: Available<br>Surface: 12 m²<br>Size: 3m x 4m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059825630934764,
+              36.74375145225376
+            ],
+            [
+              5.059855796530363,
+              36.743737526387825
+            ],
+            [
+              5.059855796530363,
+              36.743737526387825
+            ],
+            [
+              5.059832440588943,
+              36.7437062502614
+            ],
+            [
+              5.059802274993344,
+              36.74372017612733
+            ],
+            [
+              5.059825630934764,
+              36.74375145225376
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 45,
+      "properties": {
+        "id": "45",
+        "title": "Available",
+        "name": "Available",
+        "surface": 20,
+        "width": 4,
+        "height": 5,
+        "description": "<strong>Stand 45</strong><br>Exhibitor: Available<br>Surface: 20 m²<br>Size: 4m x 5m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.0597309179347905,
+              36.74380569083848
+            ],
+            [
+              5.059771138728921,
+              36.743787123017235
+            ],
+            [
+              5.059771138728921,
+              36.743787123017235
+            ],
+            [
+              5.059741943802147,
+              36.7437480278592
+            ],
+            [
+              5.059701723008016,
+              36.74376659568044
+            ],
+            [
+              5.0597309179347905,
+              36.74380569083848
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 32,
+      "properties": {
+        "id": "32",
+        "title": "Available",
+        "name": "Available",
+        "surface": 24,
+        "width": 4,
+        "height": 6,
+        "description": "<strong>Stand 32</strong><br>Exhibitor: Available<br>Surface: 24 m²<br>Size: 4m x 6m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059630365949461,
+              36.743852110391586
+            ],
+            [
+              5.059670586743593,
+              36.74383354257034
+            ],
+            [
+              5.059670586743593,
+              36.74383354257034
+            ],
+            [
+              5.0596355528314625,
+              36.7437866283807
+            ],
+            [
+              5.059595332037332,
+              36.74380519620194
+            ],
+            [
+              5.059630365949461,
+              36.743852110391586
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 37,
+      "properties": {
+        "id": "37",
+        "title": "Available",
+        "name": "Available",
+        "surface": 16,
+        "width": 4,
+        "height": 4,
+        "description": "<strong>Stand 37</strong><br>Exhibitor: Available<br>Surface: 16 m²<br>Size: 4m x 4m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059647230802173,
+              36.743802266443915
+            ],
+            [
+              5.059687451596305,
+              36.74378369862267
+            ],
+            [
+              5.059687451596305,
+              36.74378369862267
+            ],
+            [
+              5.059664095654885,
+              36.743752422496236
+            ],
+            [
+              5.059623874860753,
+              36.74377099031748
+            ],
+            [
+              5.059647230802173,
+              36.743802266443915
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 13,
+      "properties": {
+        "id": "13",
+        "title": "Available",
+        "name": "Available",
+        "surface": 12,
+        "width": 3,
+        "height": 4,
+        "description": "<strong>Stand 13</strong><br>Exhibitor: Available<br>Surface: 12 m²<br>Size: 3m x 4m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059802274993344,
+              36.74372017612733
+            ],
+            [
+              5.059832440588943,
+              36.7437062502614
+            ],
+            [
+              5.059832440588943,
+              36.7437062502614
+            ],
+            [
+              5.059809084647523,
+              36.74367497413497
+            ],
+            [
+              5.059778919051925,
+              36.7436889000009
+            ],
+            [
+              5.059802274993344,
+              36.74372017612733
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 26,
+      "properties": {
+        "id": "26",
+        "title": "Available",
+        "name": "Available",
+        "surface": 20,
+        "width": 4,
+        "height": 5,
+        "description": "<strong>Stand 26</strong><br>Exhibitor: Available<br>Surface: 20 m²<br>Size: 4m x 5m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.05953662361831,
+              36.74385332795233
+            ],
+            [
+              5.059576844412442,
+              36.74383476013109
+            ],
+            [
+              5.059576844412442,
+              36.74383476013109
+            ],
+            [
+              5.059547649485668,
+              36.74379566497305
+            ],
+            [
+              5.0595074286915365,
+              36.74381423279429
+            ],
+            [
+              5.05953662361831,
+              36.74385332795233
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 49,
+      "properties": {
+        "id": "49",
+        "title": "Available",
+        "name": "Available",
+        "surface": 15,
+        "width": 3,
+        "height": 5,
+        "description": "<strong>Stand 49</strong><br>Exhibitor: Available<br>Surface: 15 m²<br>Size: 3m x 5m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059741943802147,
+              36.7437480278592
+            ],
+            [
+              5.059772109397746,
+              36.74373410199326
+            ],
+            [
+              5.059772109397746,
+              36.74373410199326
+            ],
+            [
+              5.059742914470971,
+              36.743695006835225
+            ],
+            [
+              5.059712748875373,
+              36.74370893270116
+            ],
+            [
+              5.059741943802147,
+              36.7437480278592
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 44,
+      "properties": {
+        "id": "44",
+        "title": "Available",
+        "name": "Available",
+        "surface": 20,
+        "width": 4,
+        "height": 5,
+        "description": "<strong>Stand 44</strong><br>Exhibitor: Available<br>Surface: 20 m²<br>Size: 4m x 5m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059701723008016,
+              36.74376659568044
+            ],
+            [
+              5.059741943802147,
+              36.7437480278592
+            ],
+            [
+              5.059741943802147,
+              36.7437480278592
+            ],
+            [
+              5.059712748875373,
+              36.74370893270116
+            ],
+            [
+              5.059672528081241,
+              36.743727500522404
+            ],
+            [
+              5.059701723008016,
+              36.74376659568044
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 31,
+      "properties": {
+        "id": "31",
+        "title": "Available",
+        "name": "Available",
+        "surface": 24,
+        "width": 4,
+        "height": 6,
+        "description": "<strong>Stand 31</strong><br>Exhibitor: Available<br>Surface: 24 m²<br>Size: 4m x 6m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059595332037332,
+              36.74380519620194
+            ],
+            [
+              5.0596355528314625,
+              36.7437866283807
+            ],
+            [
+              5.0596355528314625,
+              36.7437866283807
+            ],
+            [
+              5.059600518919333,
+              36.74373971419105
+            ],
+            [
+              5.059560298125201,
+              36.743758282012294
+            ],
+            [
+              5.059595332037332,
+              36.74380519620194
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 38,
+      "properties": {
+        "id": "38",
+        "title": "Available",
+        "name": "Available",
+        "surface": 16,
+        "width": 4,
+        "height": 4,
+        "description": "<strong>Stand 38</strong><br>Exhibitor: Available<br>Surface: 16 m²<br>Size: 4m x 4m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059623874860753,
+              36.74377099031748
+            ],
+            [
+              5.059664095654885,
+              36.743752422496236
+            ],
+            [
+              5.059664095654885,
+              36.743752422496236
+            ],
+            [
+              5.059640739713465,
+              36.74372114636981
+            ],
+            [
+              5.059600518919333,
+              36.74373971419105
+            ],
+            [
+              5.059623874860753,
+              36.74377099031748
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 12,
+      "properties": {
+        "id": "12",
+        "title": "Available",
+        "name": "Available",
+        "surface": 21,
+        "width": 3,
+        "height": 7,
+        "description": "<strong>Stand 12</strong><br>Exhibitor: Available<br>Surface: 21 m²<br>Size: 3m x 7m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059778919051925,
+              36.7436889000009
+            ],
+            [
+              5.059809084647523,
+              36.74367497413497
+            ],
+            [
+              5.059809084647523,
+              36.74367497413497
+            ],
+            [
+              5.059768211750039,
+              36.743620240913714
+            ],
+            [
+              5.05973804615444,
+              36.74363416677965
+            ],
+            [
+              5.059778919051925,
+              36.7436889000009
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 27,
+      "properties": {
+        "id": "27",
+        "title": "Available",
+        "name": "Available",
+        "surface": 20,
+        "width": 4,
+        "height": 5,
+        "description": "<strong>Stand 27</strong><br>Exhibitor: Available<br>Surface: 20 m²<br>Size: 4m x 5m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.0595074286915365,
+              36.74381423279429
+            ],
+            [
+              5.059547649485668,
+              36.74379566497305
+            ],
+            [
+              5.059547649485668,
+              36.74379566497305
+            ],
+            [
+              5.059518454558893,
+              36.74375656981501
+            ],
+            [
+              5.059478233764762,
+              36.743775137636256
+            ],
+            [
+              5.0595074286915365,
+              36.74381423279429
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 43,
+      "properties": {
+        "id": "43",
+        "title": "Available",
+        "name": "Available",
+        "surface": 35,
+        "width": 7,
+        "height": 5,
+        "description": "<strong>Stand 43</strong><br>Exhibitor: Available<br>Surface: 35 m²<br>Size: 7m x 5m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059672528081241,
+              36.743727500522404
+            ],
+            [
+              5.059742914470971,
+              36.743695006835225
+            ],
+            [
+              5.059742914470971,
+              36.743695006835225
+            ],
+            [
+              5.059713719544196,
+              36.74365591167719
+            ],
+            [
+              5.059643333154466,
+              36.74368840536437
+            ],
+            [
+              5.059672528081241,
+              36.743727500522404
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 30,
+      "properties": {
+        "id": "30",
+        "title": "Available",
+        "name": "Available",
+        "surface": 24,
+        "width": 8,
+        "height": 3,
+        "description": "<strong>Stand 30</strong><br>Exhibitor: Available<br>Surface: 24 m²<br>Size: 8m x 3m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059560298125201,
+              36.743758282012294
+            ],
+            [
+              5.059640739713465,
+              36.74372114636981
+            ],
+            [
+              5.059640739713465,
+              36.74372114636981
+            ],
+            [
+              5.0596232227574,
+              36.74369768927499
+            ],
+            [
+              5.059542781169137,
+              36.743734824917475
+            ],
+            [
+              5.059560298125201,
+              36.743758282012294
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 11,
+      "properties": {
+        "id": "11",
+        "title": "Available",
+        "name": "Available",
+        "surface": 9,
+        "width": 3,
+        "height": 3,
+        "description": "<strong>Stand 11</strong><br>Exhibitor: Available<br>Surface: 9 m²<br>Size: 3m x 3m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.05973804615444,
+              36.74363416677965
+            ],
+            [
+              5.059768211750039,
+              36.743620240913714
+            ],
+            [
+              5.059768211750039,
+              36.743620240913714
+            ],
+            [
+              5.059750694793974,
+              36.743596783818894
+            ],
+            [
+              5.059720529198375,
+              36.74361070968483
+            ],
+            [
+              5.05973804615444,
+              36.74363416677965
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 42,
+      "properties": {
+        "id": "42",
+        "title": "Available",
+        "name": "Available",
+        "surface": 21,
+        "width": 7,
+        "height": 3,
+        "description": "<strong>Stand 42</strong><br>Exhibitor: Available<br>Surface: 21 m²<br>Size: 7m x 3m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059625816198401,
+              36.74366494826955
+            ],
+            [
+              5.059696202588132,
+              36.74363245458237
+            ],
+            [
+              5.059696202588132,
+              36.74363245458237
+            ],
+            [
+              5.059678685632067,
+              36.74360899748755
+            ],
+            [
+              5.059608299242337,
+              36.74364149117472
+            ],
+            [
+              5.059625816198401,
+              36.74366494826955
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 10,
+      "properties": {
+        "id": "10",
+        "title": "Available",
+        "name": "Available",
+        "surface": 9,
+        "width": 3,
+        "height": 3,
+        "description": "<strong>Stand 10</strong><br>Exhibitor: Available<br>Surface: 9 m²<br>Size: 3m x 3m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059720529198375,
+              36.74361070968483
+            ],
+            [
+              5.059750694793974,
+              36.743596783818894
+            ],
+            [
+              5.059750694793974,
+              36.743596783818894
+            ],
+            [
+              5.059733177837909,
+              36.743573326724075
+            ],
+            [
+              5.05970301224231,
+              36.743587252590004
+            ],
+            [
+              5.059720529198375,
+              36.74361070968483
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 29,
+      "properties": {
+        "id": "29",
+        "title": "Available",
+        "name": "Available",
+        "surface": 40,
+        "width": 8,
+        "height": 5,
+        "description": "<strong>Stand 29</strong><br>Exhibitor: Available<br>Surface: 40 m²<br>Size: 8m x 5m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059525264213072,
+              36.743711367822655
+            ],
+            [
+              5.059605705801335,
+              36.74367423218017
+            ],
+            [
+              5.059605705801335,
+              36.74367423218017
+            ],
+            [
+              5.05957651087456,
+              36.74363513702213
+            ],
+            [
+              5.059496069286297,
+              36.74367227266462
+            ],
+            [
+              5.059525264213072,
+              36.743711367822655
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1,
+      "properties": {
+        "id": "1",
+        "title": "Available",
+        "name": "Available",
+        "surface": 20,
+        "width": 4,
+        "height": 5,
+        "description": "<strong>Stand 1</strong><br>Exhibitor: Available<br>Surface: 20 m²<br>Size: 4m x 5m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059449038837987,
+              36.743736042478226
+            ],
+            [
+              5.059489259632119,
+              36.74371747465698
+            ],
+            [
+              5.059489259632119,
+              36.74371747465698
+            ],
+            [
+              5.059460064705344,
+              36.743678379498945
+            ],
+            [
+              5.059419843911212,
+              36.74369694732019
+            ],
+            [
+              5.059449038837987,
+              36.743736042478226
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 41,
+      "properties": {
+        "id": "41",
+        "title": "Available",
+        "name": "Available",
+        "surface": 16,
+        "width": 4,
+        "height": 4,
+        "description": "<strong>Stand 41</strong><br>Exhibitor: Available<br>Surface: 16 m²<br>Size: 4m x 4m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059608299242337,
+              36.74364149117472
+            ],
+            [
+              5.059648520036468,
+              36.74362292335348
+            ],
+            [
+              5.059648520036468,
+              36.74362292335348
+            ],
+            [
+              5.059625164095048,
+              36.74359164722705
+            ],
+            [
+              5.059584943300917,
+              36.74361021504829
+            ],
+            [
+              5.059608299242337,
+              36.74364149117472
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 9,
+      "properties": {
+        "id": "9",
+        "title": "Available",
+        "name": "Available",
+        "surface": 9,
+        "width": 3,
+        "height": 3,
+        "description": "<strong>Stand 9</strong><br>Exhibitor: Available<br>Surface: 9 m²<br>Size: 3m x 3m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.05970301224231,
+              36.743587252590004
+            ],
+            [
+              5.059733177837909,
+              36.743573326724075
+            ],
+            [
+              5.059733177837909,
+              36.743573326724075
+            ],
+            [
+              5.059715660881844,
+              36.74354986962925
+            ],
+            [
+              5.059685495286246,
+              36.743563795495184
+            ],
+            [
+              5.05970301224231,
+              36.743587252590004
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 50,
+      "properties": {
+        "id": "50",
+        "title": "Available",
+        "name": "Available",
+        "surface": 21,
+        "width": 3,
+        "height": 7,
+        "description": "<strong>Stand 50</strong><br>Exhibitor: Available<br>Surface: 21 m²<br>Size: 3m x 7m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059648520036468,
+              36.74362292335348
+            ],
+            [
+              5.059678685632067,
+              36.74360899748755
+            ],
+            [
+              5.059678685632067,
+              36.74360899748755
+            ],
+            [
+              5.059637812734582,
+              36.743554264266294
+            ],
+            [
+              5.059607647138983,
+              36.74356819013223
+            ],
+            [
+              5.059648520036468,
+              36.74362292335348
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 28,
+      "properties": {
+        "id": "28",
+        "title": "Available",
+        "name": "Available",
+        "surface": 20,
+        "width": 4,
+        "height": 5,
+        "description": "<strong>Stand 28</strong><br>Exhibitor: Available<br>Surface: 20 m²<br>Size: 4m x 5m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059496069286297,
+              36.74367227266462
+            ],
+            [
+              5.059536290080429,
+              36.743653704843375
+            ],
+            [
+              5.059536290080429,
+              36.743653704843375
+            ],
+            [
+              5.059507095153654,
+              36.74361460968534
+            ],
+            [
+              5.059466874359522,
+              36.74363317750658
+            ],
+            [
+              5.059496069286297,
+              36.74367227266462
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 39,
+      "properties": {
+        "id": "39",
+        "title": "Available",
+        "name": "Available",
+        "surface": 20,
+        "width": 4,
+        "height": 5,
+        "description": "<strong>Stand 39</strong><br>Exhibitor: Available<br>Surface: 20 m²<br>Size: 4m x 5m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059536290080429,
+              36.743653704843375
+            ],
+            [
+              5.05957651087456,
+              36.74363513702213
+            ],
+            [
+              5.05957651087456,
+              36.74363513702213
+            ],
+            [
+              5.0595473159477855,
+              36.743596041864095
+            ],
+            [
+              5.059507095153654,
+              36.74361460968534
+            ],
+            [
+              5.059536290080429,
+              36.743653704843375
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 40,
+      "properties": {
+        "id": "40",
+        "title": "Available",
+        "name": "Available",
+        "surface": 12,
+        "width": 4,
+        "height": 3,
+        "description": "<strong>Stand 40</strong><br>Exhibitor: Available<br>Surface: 12 m²<br>Size: 4m x 3m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059584943300917,
+              36.74361021504829
+            ],
+            [
+              5.059625164095048,
+              36.74359164722705
+            ],
+            [
+              5.059625164095048,
+              36.74359164722705
+            ],
+            [
+              5.059607647138983,
+              36.74356819013223
+            ],
+            [
+              5.059567426344851,
+              36.74358675795347
+            ],
+            [
+              5.059584943300917,
+              36.74361021504829
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "properties": {
+        "id": "2",
+        "title": "Available",
+        "name": "Available",
+        "surface": 20,
+        "width": 4,
+        "height": 5,
+        "description": "<strong>Stand 2</strong><br>Exhibitor: Available<br>Surface: 20 m²<br>Size: 4m x 5m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059419843911212,
+              36.74369694732019
+            ],
+            [
+              5.059460064705344,
+              36.743678379498945
+            ],
+            [
+              5.059460064705344,
+              36.743678379498945
+            ],
+            [
+              5.059430869778569,
+              36.74363928434091
+            ],
+            [
+              5.059390648984437,
+              36.74365785216215
+            ],
+            [
+              5.059419843911212,
+              36.74369694732019
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 8,
+      "properties": {
+        "id": "8",
+        "title": "Available",
+        "name": "Available",
+        "surface": 12,
+        "width": 3,
+        "height": 4,
+        "description": "<strong>Stand 8</strong><br>Exhibitor: Available<br>Surface: 12 m²<br>Size: 3m x 4m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059685495286246,
+              36.743563795495184
+            ],
+            [
+              5.059715660881844,
+              36.74354986962925
+            ],
+            [
+              5.059715660881844,
+              36.74354986962925
+            ],
+            [
+              5.059692304940424,
+              36.74351859350282
+            ],
+            [
+              5.059662139344826,
+              36.743532519368756
+            ],
+            [
+              5.059685495286246,
+              36.743563795495184
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "properties": {
+        "id": "3",
+        "title": "Available",
+        "name": "Available",
+        "surface": 16,
+        "width": 4,
+        "height": 4,
+        "description": "<strong>Stand 3</strong><br>Exhibitor: Available<br>Surface: 16 m²<br>Size: 4m x 4m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059390648984437,
+              36.74365785216215
+            ],
+            [
+              5.059430869778569,
+              36.74363928434091
+            ],
+            [
+              5.059430869778569,
+              36.74363928434091
+            ],
+            [
+              5.059407513837149,
+              36.74360800821448
+            ],
+            [
+              5.059367293043017,
+              36.74362657603572
+            ],
+            [
+              5.059390648984437,
+              36.74365785216215
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "properties": {
+        "id": "4",
+        "title": "Available",
+        "name": "Available",
+        "surface": 24,
+        "width": 8,
+        "height": 3,
+        "description": "<strong>Stand 4</strong><br>Exhibitor: Available<br>Surface: 24 m²<br>Size: 8m x 3m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059455196388813,
+              36.74361753944336
+            ],
+            [
+              5.059535637977076,
+              36.74358040380088
+            ],
+            [
+              5.059535637977076,
+              36.74358040380088
+            ],
+            [
+              5.059518121021011,
+              36.74355694670606
+            ],
+            [
+              5.059437679432748,
+              36.743594082348544
+            ],
+            [
+              5.059455196388813,
+              36.74361753944336
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "properties": {
+        "id": "5",
+        "title": "Available",
+        "name": "Available",
+        "surface": 12,
+        "width": 4,
+        "height": 3,
+        "description": "<strong>Stand 5</strong><br>Exhibitor: Available<br>Surface: 12 m²<br>Size: 4m x 3m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059535637977076,
+              36.74358040380088
+            ],
+            [
+              5.059575858771208,
+              36.743561835979634
+            ],
+            [
+              5.059575858771208,
+              36.743561835979634
+            ],
+            [
+              5.059558341815142,
+              36.743538378884814
+            ],
+            [
+              5.059518121021011,
+              36.74355694670606
+            ],
+            [
+              5.059535637977076,
+              36.74358040380088
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "properties": {
+        "id": "6",
+        "title": "Available",
+        "name": "Available",
+        "surface": 15,
+        "width": 5,
+        "height": 3,
+        "description": "<strong>Stand 6</strong><br>Exhibitor: Available<br>Surface: 15 m²<br>Size: 5m x 3m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059575858771208,
+              36.743561835979634
+            ],
+            [
+              5.059626134763872,
+              36.74353862620308
+            ],
+            [
+              5.059626134763872,
+              36.74353862620308
+            ],
+            [
+              5.0596086178078075,
+              36.74351516910826
+            ],
+            [
+              5.059558341815142,
+              36.743538378884814
+            ],
+            [
+              5.059575858771208,
+              36.743561835979634
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7,
+      "properties": {
+        "id": "7",
+        "title": "Available",
+        "name": "Available",
+        "surface": 12,
+        "width": 3,
+        "height": 4,
+        "description": "<strong>Stand 7</strong><br>Exhibitor: Available<br>Surface: 12 m²<br>Size: 3m x 4m"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.059662139344826,
+              36.743532519368756
+            ],
+            [
+              5.059692304940424,
+              36.74351859350282
+            ],
+            [
+              5.059692304940424,
+              36.74351859350282
+            ],
+            [
+              5.059668948999005,
+              36.74348731737639
+            ],
+            [
+              5.059638783403406,
+              36.74350124324233
+            ],
+            [
+              5.059662139344826,
+              36.743532519368756
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>Floor Plan - CCISB Interactive Map</title>
+    <meta name="viewport" content="initial-scale=1,maximum-scale=1,user-scalable=no">
+    <!-- MapLibre -->
+    <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+    <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet" />
+    <!-- Icons & Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --primary: #4f46e5;
+            --bg-glass: rgba(255, 255, 255, 0.95);
+            --border: #e2e8f0;
+            --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+            background: #f1f5f9;
+            overflow: hidden;
+        }
+
+        #map {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            width: 100%;
+        }
+
+        /* Search Bar */
+        .search-container {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            width: 380px;
+            z-index: 10;
+        }
+
+        .search-box {
+            background: var(--bg-glass);
+            padding: 12px 16px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border);
+            backdrop-filter: blur(8px);
+        }
+
+        .search-icon {
+            color: #94a3b8;
+            margin-right: 12px;
+        }
+
+        .search-input {
+            border: none;
+            background: transparent;
+            width: 100%;
+            outline: none;
+            font-size: 15px;
+            color: #1e293b;
+        }
+
+        .search-results {
+            background: var(--bg-glass);
+            margin-top: 8px;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            max-height: 400px;
+            overflow-y: auto;
+            display: none;
+            border: 1px solid var(--border);
+        }
+
+        .result-item {
+            padding: 12px 16px;
+            cursor: pointer;
+            border-bottom: 1px solid #f1f5f9;
+            transition: background 0.2s;
+        }
+
+        .result-item:hover {
+            background: #f8fafc;
+        }
+
+        .result-title {
+            font-weight: 600;
+            font-size: 14px;
+            color: #0f172a;
+        }
+
+        .result-subtitle {
+            font-size: 12px;
+            color: #64748b;
+        }
+
+        /* Right Panel Controls */
+        .controls-right {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            z-index: 10;
+        }
+
+        .control-panel {
+            background: var(--bg-glass);
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border);
+            padding: 4px;
+            display: flex;
+            flex-direction: column;
+            backdrop-filter: blur(8px);
+        }
+
+        .btn-tool {
+            width: 44px;
+            height: 44px;
+            border: none;
+            background: transparent;
+            border-radius: 8px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #475569;
+            transition: all 0.2s;
+        }
+
+        .btn-tool:hover {
+            background: #f1f5f9;
+            color: var(--primary);
+        }
+
+        .btn-tool.active {
+            color: var(--primary);
+            background: #eef2ff;
+        }
+
+        /* Legend */
+        .legend {
+            position: absolute;
+            bottom: 30px;
+            left: 20px;
+            background: var(--bg-glass);
+            padding: 16px;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border);
+            z-index: 10;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 8px;
+            font-size: 13px;
+            font-weight: 500;
+            color: #334155;
+        }
+
+        .legend-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            margin-right: 10px;
+        }
+
+        /* Popup Styles */
+        .mapboxgl-popup-content {
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+
+<body>
+    <div id="map"></div>
+
+    <!-- Search Overlay -->
+    <div class="search-container">
+        <div class="search-box">
+            <i data-lucide="search" class="search-icon"></i>
+            <input type="text" class="search-input" placeholder="Recherche par nom, stand..." id="searchInput">
+        </div>
+        <div class="search-results" id="searchResults"></div>
+    </div>
+
+    <!-- Tool Panel -->
+    <div class="controls-right">
+        <div class="control-panel">
+            <button class="btn-tool" onclick="toggleStyle()" id="styleToggle" title="Basculer Satellitte/Plan">
+                <i data-lucide="layers"></i>
+            </button>
+            <button class="btn-tool" onclick="toggle3D()" id="btn3D" title="Mode 3D">
+                <i data-lucide="box"></i>
+            </button>
+            <button class="btn-tool" onclick="map.easeTo({pitch: 0, bearing: 0})" title="Réinitialiser l'orientation">
+                <i data-lucide="compass"></i>
+            </button>
+        </div>
+        <div class="control-panel">
+            <button class="btn-tool" onclick="focusOnPlan()" title="Zoomer sur le plan">
+                <i data-lucide="maximize"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Legend -->
+    <div class="legend">
+        <div class="legend-item">
+            <div class="legend-dot" style="background: #10b981;"></div>Disponible
+        </div>
+        <div class="legend-item">
+            <div class="legend-dot" style="background: #ef4444;"></div>Réservé
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+
+        const STYLES = {
+            osm: {
+                "version": 8,
+                "sources": {
+                    "osm": {
+                        "type": "raster",
+                        "tiles": ["https://a.tile.openstreetmap.org/{z}/{x}/{y}.png"],
+                        "tileSize": 256,
+                        "attribution": "&copy; OpenStreetMap"
+                    }
+                },
+                "layers": [{ "id": "base", "type": "raster", "source": "osm", "paint": { "raster-opacity": 0.9 } }]
+            },
+            satellite: {
+                "version": 8,
+                "sources": {
+                    "satellite": {
+                        "type": "raster",
+                        "tiles": ["https://mt1.google.com/vt/lyrs=y&x={x}&y={y}&z={z}"],
+                        "tileSize": 256,
+                        "attribution": "&copy; Google"
+                    }
+                },
+                "layers": [{ "id": "base", "type": "raster", "source": "satellite" }]
+            }
+        };
+
+        const map = new maplibregl.Map({
+            container: 'map',
+            style: STYLES.osm,
+            center: [5.05963, 36.7438],
+            zoom: 18,
+            pitch: 0
+        });
+
+        let currentStyle = 'osm';
+        let is3D = false;
+        let floorPlanData = null;
+
+        function toggleStyle() {
+            currentStyle = currentStyle === 'osm' ? 'satellite' : 'osm';
+            map.setStyle(STYLES[currentStyle], { diff: false });
+
+            // MapLibre removes everything on setStyle. Re-setup on style.load.
+            map.once('style.load', () => {
+                if (floorPlanData) {
+                    addStandsToMap(floorPlanData);
+                    // Force refresh of 3D/Fill states based on is3D toggle
+                    map.setPaintProperty('stands-extrusion', 'fill-extrusion-opacity', is3D ? 0.7 : 0);
+                    map.setPaintProperty('stands-fill', 'fill-opacity', is3D ? 0.2 : 0.6);
+                    map.setPaintProperty('stands-outline', 'line-opacity', is3D ? 0 : 0.8);
+                }
+            });
+        }
+
+        function toggle3D() {
+            is3D = !is3D;
+            document.getElementById('btn3D').classList.toggle('active', is3D);
+            map.setPaintProperty('stands-extrusion', 'fill-extrusion-opacity', is3D ? 0.7 : 0);
+            map.setPaintProperty('stands-fill', 'fill-opacity', is3D ? 0.2 : 0.6);
+            map.setPaintProperty('stands-outline', 'line-opacity', is3D ? 0 : 0.8);
+            if (is3D) {
+                if (map.getPitch() === 0) map.easeTo({ pitch: 45 });
+            } else {
+                map.easeTo({ pitch: 0, bearing: 0 });
+            }
+        }
+
+        async function focusOnPlan() {
+            if (!floorPlanData) return;
+            const bounds = new maplibregl.LngLatBounds();
+            floorPlanData.features.forEach(f => {
+                if (f.geometry.type === 'Polygon') f.geometry.coordinates[0].forEach(coord => bounds.extend(coord));
+            });
+            map.fitBounds(bounds, { padding: 100, duration: 1000 });
+        }
+
+        function addStandsToMap(data) {
+            map.addSource('stands', { 'type': 'geojson', 'data': data, 'generateId': true });
+
+            const colorExpr = ['match', ['get', 'Status'], 'Disponible', '#10b981', '#ef4444'];
+
+            map.addLayer({
+                'id': 'stands-extrusion',
+                'type': 'fill-extrusion',
+                'source': 'stands',
+                'paint': {
+                    'fill-extrusion-color': colorExpr,
+                    'fill-extrusion-height': 1,
+                    'fill-extrusion-opacity': is3D ? 0.7 : 0,
+                    'fill-extrusion-base': 0
+                }
+            });
+
+            map.addLayer({
+                'id': 'stands-fill',
+                'type': 'fill',
+                'source': 'stands',
+                'paint': {
+                    'fill-color': colorExpr,
+                    'fill-opacity': ['case', ['boolean', ['feature-state', 'hover'], false], 0.9, is3D ? 0.2 : 0.6]
+                }
+            });
+
+            map.addLayer({
+                'id': 'stands-outline',
+                'type': 'line',
+                'source': 'stands',
+                'paint': { 'line-color': '#ffffff', 'line-width': 1.5, 'line-opacity': is3D ? 0 : 0.8 }
+            });
+
+            map.addLayer({
+                'id': 'stands-labels',
+                'type': 'symbol',
+                'source': 'stands',
+                'filter': ['!=', ['get', 'type'], 'entrance'],
+                'layout': {
+                    'text-field': ['get', 'id'],
+                    'text-size': 11,
+                    'text-font': ['Open Sans Bold', 'Arial Unicode MS Bold'],
+                    'text-allow-overlap': true
+                },
+                'paint': { 'text-color': '#ffffff', 'text-halo-color': '#000000', 'text-halo-width': 1.5 }
+            });
+
+            // Entrance Marker (DOM-based for guaranteed visibility)
+            if (map.getSource('stands')) {
+                const entranceFeatures = data.features.filter(f => f.properties.type === 'entrance');
+
+                // Clear existing markers
+                document.querySelectorAll('.entrance-marker').forEach(el => el.remove());
+
+                entranceFeatures.forEach((entranceFeature, index) => {
+                    // Create marker container
+                    const el = document.createElement('div');
+                    el.className = 'entrance-marker';
+                    el.style.pointerEvents = 'none'; // click through
+
+                    // Inner scalable content
+                    const content = document.createElement('div');
+                    content.innerHTML = 'ENTRÉE / SORTIE';
+                    content.style.backgroundColor = 'white';
+                    content.style.color = '#dc2626';
+                    content.style.padding = '3px 6px';
+                    content.style.borderRadius = '3px';
+                    content.style.border = '1.5px solid #dc2626';
+                    content.style.fontWeight = 'bold';
+                    content.style.fontSize = '12px';
+                    content.style.textAlign = 'center';
+                    content.style.whiteSpace = 'nowrap';
+                    content.style.boxShadow = '0 1px 3px rgba(0,0,0,0.2)';
+                    // Center transform origin for proper scaling
+                    content.style.transformOrigin = 'center bottom';
+
+                    el.appendChild(content);
+
+                    new maplibregl.Marker({ element: el, anchor: 'bottom' })
+                        .setLngLat(entranceFeature.geometry.coordinates)
+                        .addTo(map);
+
+                    // Store reference for scaling updates
+                    el.dataset.type = 'entrance-marker';
+                });
+
+                // Scale marker based on zoom to mimic "ground" scaling
+                function updateMarkerVisibility() {
+                    const zoom = map.getZoom();
+                    // Scale factor: 1 at zoom 20.5 (very close), smaller as you zoom out
+                    let scale = Math.pow(2, zoom - 20.5);
+
+                    const markers = document.querySelectorAll('.entrance-marker');
+                    markers.forEach(el => {
+                        // Clamp scale to keep it visible but small at high levels, or hide if too small
+                        if (zoom < 16) {
+                            el.style.display = 'none';
+                        } else {
+                            el.style.display = 'block';
+                            // The inner content is the first child
+                            if (el.firstChild) {
+                                el.firstChild.style.transform = `scale(${scale})`;
+                            }
+                        }
+                    });
+                }
+
+                // Remove existing listener to prevent duplicates if function re-runs
+                map.off('zoom', updateMarkerVisibility);
+                map.on('zoom', updateMarkerVisibility);
+                updateMarkerVisibility(); // Initial check
+            }
+
+            // Interaction
+            let hoveredId = null;
+            map.on('mousemove', 'stands-fill', (e) => {
+                if (e.features.length > 0) {
+                    if (hoveredId !== null) map.setFeatureState({ source: 'stands', id: hoveredId }, { hover: false });
+                    hoveredId = e.features[0].id;
+                    map.setFeatureState({ source: 'stands', id: hoveredId }, { hover: true });
+                    map.getCanvas().style.cursor = 'pointer';
+                }
+            });
+            map.on('mouseleave', 'stands-fill', () => {
+                if (hoveredId !== null) map.setFeatureState({ source: 'stands', id: hoveredId }, { hover: false });
+                hoveredId = null;
+                map.getCanvas().style.cursor = '';
+            });
+            map.on('click', 'stands-fill', (e) => {
+                const props = e.features[0].properties;
+                new maplibregl.Popup()
+                    .setLngLat(e.lngLat)
+                    .setHTML(props.description || `<strong>Stand ${props.id}</strong>`)
+                    .addTo(map);
+            });
+        }
+
+        // Search Logic
+        const searchInput = document.getElementById('searchInput');
+        const searchResults = document.getElementById('searchResults');
+
+        searchInput.addEventListener('input', (e) => {
+            const query = e.target.value.toLowerCase();
+            if (!query || !floorPlanData) {
+                searchResults.style.display = 'none';
+                return;
+            }
+
+            const filtered = floorPlanData.features.filter(f => {
+                const props = f.properties;
+                return props.id.toString().toLowerCase().includes(query) ||
+                    (props.Exposant && props.Exposant.toLowerCase().includes(query));
+            }).slice(0, 10);
+
+            if (filtered.length > 0) {
+                searchResults.innerHTML = filtered.map(f => `
+                    <div class="result-item" onclick="zoomToStand('${f.properties.id}')">
+                        <div class="result-title">Stand ${f.properties.id}</div>
+                        <div class="result-subtitle">${f.properties.Exposant || 'Disponible'}</div>
+                    </div>
+                `).join('');
+                searchResults.style.display = 'block';
+            } else {
+                searchResults.style.display = 'none';
+            }
+        });
+
+        window.zoomToStand = (id) => {
+            const feature = floorPlanData.features.find(f => f.properties.id.toString() === id.toString());
+            if (feature) {
+                const bounds = new maplibregl.LngLatBounds();
+                feature.geometry.coordinates[0].forEach(coord => bounds.extend(coord));
+                map.fitBounds(bounds, { padding: 150, duration: 1000 });
+
+                // Show popup
+                const center = bounds.getCenter();
+                new maplibregl.Popup()
+                    .setLngLat(center)
+                    .setHTML(feature.properties.description)
+                    .addTo(map);
+
+                searchResults.style.display = 'none';
+                searchInput.value = `Stand ${id}`;
+            }
+        };
+
+        map.on('load', async () => {
+            const response = await fetch('floorplan.geojson');
+            floorPlanData = await response.json();
+            addStandsToMap(floorPlanData);
+            focusOnPlan();
+        });
+    </script>
+</body>
+
+</html>

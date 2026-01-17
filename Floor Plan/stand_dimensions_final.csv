@@ -1,0 +1,52 @@
+ID,Name,Surface_m2,Width_m,Length_m,Status,Grid_Row,Grid_Col
+1,"COGB LA BELLE",20,4,5,Réservé,42,7
+2,"Stand 2",20,5,4,Disponible,47,7
+3,"SPA EATIT Ex Icotal",16,4,4,Réservé,51,7
+4,"SARL NOMADE AYRIS",24,5,4.8,Réservé,51,15
+5,"EURL CONTRA 2P RAMINA",12,4,3,Réservé,51,20
+6,"Stand 6",15,8,1.875,Disponible,51,24
+7,"SPA C&H ALCOST",12,3.4641016151377544,3.4641016151377544,Réservé,51,32
+8,"LEATHER INDUSTRIE",12,3,4,Réservé,47,32
+9,"GENERAL EMBALLAGE",9,2.25,4,Réservé,43,32
+10,"PASTA WORLD",9,3,3,Réservé,40,32
+11,"Biscuiterie tidja sarl",15,5,3,Réservé,37,32
+12,"-",21,3.5,6,Disponible,31,32
+13,"SPA ENASEL",12,2.4,5,Réservé,26,32
+14,"Stand 14",12,3,4,Disponible,22,32
+15,"Stand 15",12,3,4,Disponible,18,32
+16,"Stand 16",12,3,4,Disponible,14,32
+17,"Stand 17",12,3.4641016151377544,3.4641016151377544,Disponible,5,21
+17,"Stand 17",12,3,4,Disponible,10,32
+18,"Stand 18",12,3,4,Disponible,6,32
+19,"Stand 19",15,5,3,Disponible,6,27
+20,"ABIA FOOD",9,6,1.5,Réservé,6,21
+21,"SNC LUXABROSSE",9,3,6,Réservé,6,18
+22,"RAGNAR",9,3,3,Réservé,6,15
+23,"VALPAINT",9,3,3,Réservé,6,12
+24,"Laiterie Soummam",40,5,8,Réservé,12,7
+25,"SARL MAXIPOWER",20,2.857142857142857,7,Réservé,20,7
+26,"HOMSTYLE",20,4,5,Réservé,27,7
+27,"SARL MAXIPOWER",20,2,10,Réservé,32,7
+28,"EURL GROUZ BENHACINE",20,4,5,Réservé,46,14
+29,"SARL V M S INDUSTRIE",40,4,10,Réservé,41,15
+30,"ADMINISTRATION",24,4.898979485566356,4.898979485566356,Réservé,33,14
+31,"SARL Maxigou",24,4,3,Réservé,30,14
+32,"EURL STAR Ait Braham",24,4,6,Réservé,24,14
+33,"SARL BRILEX",32,4,8,Réservé,16,14
+34,"EURL PHENIX CONFECTION SPA",16,4,4,Réservé,12,18
+35,"SPA AGRODIVE",16,6,6,Réservé,16,18
+36,"FROMAGE WALID",16,8,4,Réservé,22,18
+37,"Stand 37",16,4,4,Disponible,26,18
+38,"Stand 38",16,4,4,Disponible,30,18
+39,"Stand 39",20,6,3.3333333333333335,Disponible,46,18
+40,"SARL MERIPLAST",12,2.4,5,Réservé,46,24
+41,"SARL SET TOUDJA",16,8,3,Réservé,43,24
+42,"DPR AXXAM",21,5.25,4,Réservé,39,24
+43,"SARL SCIS",35,5,7,Réservé,32,24
+44,"Stand 44",20,5,4,Disponible,28,24
+45,"Stand 45",20,4,5,Disponible,23,24
+46,"SARL Mixoil Lubrifiant",32,4.571428571428571,7,Réservé,16,24
+47,"Boisson KOUAS KNIAA",24,6,12,Réservé,10,26
+48,"Stand 48",15,6,5,Disponible,22,26
+49,"CEVITAL SPA ROMANA",15,3.872983346207417,3.872983346207417,Réservé,27,26
+50,"Stand 50",21,4.58257569495584,4.58257569495584,Disponible,45,26
